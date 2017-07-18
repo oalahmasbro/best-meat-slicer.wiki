@@ -1,6 +1,3 @@
-Welcome to the best-meat-slicer wiki!
-
-
 Tips to shop Online
 
 How the hell is the safe way of shopping online so as not to be fooled? Apply these 8 sure ways to avoid fraud.
